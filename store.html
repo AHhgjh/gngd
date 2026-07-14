@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>7 MILLE - سبعة ملي | متجر العطور العالمية الفاخرة</title>
+<meta name="description" content="7 MILLE متجر العطور العالمية الفاخرة - اكتشف أرقى العطور الرجالية والنسائية والعود والمسك من أفضل الماركات العالمية بتوقيع سعودي." />
+<link rel="icon" href="logo.png" type="image/png" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&family=Cinzel:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- Top Bar -->
+<div class="topbar">
+  <div class="container topbar-inner">
+    <span>🚚 شحن مجاني للطلبات فوق 300 ريال · إرجاع خلال 14 يوم</span>
+    <div class="topbar-links">
+      <a href="#">تتبع الطلب</a>
+      <a href="#">خدمة العملاء</a>
+      <button id="langToggle" class="lang-btn">EN</button>
+    </div>
+  </div>
+</div>
+
+<!-- Header -->
+<header class="header">
+  <div class="container header-inner">
+    <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="menu" data-icon="menu"></button>
+    <a href="#" class="logo">
+      <img src="logo.png" alt="7 MILLE" />
+    </a>
+    <div class="search-wrap">
+      <input type="text" placeholder="ابحث عن عطر، ماركة، أو نوع..." />
+      <button aria-label="search" data-icon="search"></button>
+    </div>
+    <div class="header-actions">
+      <a href="#" class="action-btn" id="accountBtn">
+        <span class="icon" data-icon="user"></span>
+        <span class="lbl">حسابي</span>
+      </a>
+      <a href="#" class="action-btn" id="wishBtn">
+        <span class="icon" data-icon="heart"></span>
+        <span class="lbl">المفضلة</span>
+        <span class="badge" id="wishCount">0</span>
+      </a>
+      <a href="#" class="action-btn" id="cartBtn">
+        <span class="icon" data-icon="cart"></span>
+        <span class="lbl">السلة</span>
+        <span class="badge" id="cartCount">0</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<!-- Nav -->
+<nav class="mainnav">
+  <div class="container nav-inner">
+    <ul>
+      <li><a href="#offers" data-cat="all" class="active">جميع الأقسام</a></li>
+      <li><a href="#offers" data-cat="men">عطور رجالية</a></li>
+      <li><a href="#offers" data-cat="women">عطور نسائية</a></li>
+      <li><a href="#offers" data-cat="unisex">عطور مشتركة</a></li>
+      <li><a href="#offers" data-cat="oud">العود والبخور</a></li>
+      <li><a href="#offers" data-cat="musk">المسك</a></li>
+      <li><a href="#offers" data-cat="gift">مجموعات الهدايا</a></li>
+      <li><a href="#brands">الماركات</a></li>
+      <li><a href="#offers" class="hot">عروض 🔥</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- Mobile Nav -->
+<aside class="mobile-nav">
+  <div class="mobile-nav-head">
+    <span>القائمة</span>
+    <button data-close data-icon="close" aria-label="close"></button>
+  </div>
+  <ul>
+    <li><a href="#offers" data-cat="all">جميع الأقسام</a></li>
+    <li><a href="#offers" data-cat="men">عطور رجالية</a></li>
+    <li><a href="#offers" data-cat="women">عطور نسائية</a></li>
+    <li><a href="#offers" data-cat="unisex">عطور مشتركة</a></li>
+    <li><a href="#offers" data-cat="oud">العود والبخور</a></li>
+    <li><a href="#offers" data-cat="musk">المسك</a></li>
+    <li><a href="#offers" data-cat="gift">مجموعات الهدايا</a></li>
+    <li><a href="#brands">الماركات</a></li>
+    <li><a href="#offers">عروض 🔥</a></li>
+  </ul>
+</aside>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="container hero-inner">
+    <div class="hero-text">
+      <p class="eyebrow">مجموعة 2026</p>
+      <h1>عطور تحكي هويتك</h1>
+      <p class="lead">اكتشف تشكيلة 7 MILLE من أفخم العطور العالمية والشرقية بتوقيع سعودي — من شانيل وديور وقوتشي إلى أرقى أنواع العود والمسك.</p>
+      <div class="hero-cta">
+        <a href="#offers" class="btn btn-primary">تسوق الآن</a>
+        <a href="#brands" class="btn btn-outline">استعرض الماركات</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Best Sellers Strip -->
+<section class="strip" id="offers">
+  <div class="container">
+    <div class="strip-head">
+      <span class="crown-ico" data-icon="crown"></span>
+      <h2>الأكثر مبيعاً هذا الأسبوع</h2>
+    </div>
+    <div class="strip-track" id="bestStrip"></div>
+  </div>
+</section>
+
+
+
+<!-- Filtered Catalog Grid -->
+<section class="catalog" id="catalog">
+  <div class="container">
+    <div class="strip-head" style="justify-content:space-between">
+      <h2 id="catalogTitle">جميع المنتجات</h2>
+      <span class="count" id="catalogCount"></span>
+    </div>
+    <div class="cats-grid catalog-grid" id="catalogGrid"></div>
+  </div>
+</section>
+
+<!-- Categories -->
+<section class="cats">
+  <div class="container">
+    <h2 class="section-title">تسوق حسب النوع</h2>
+    <div class="cats-grid">
+      <a href="#offers" class="cat-card" data-cat="men"><span class="cat-ico">♂</span><span>عطور رجالية</span></a>
+      <a href="#offers" class="cat-card" data-cat="women"><span class="cat-ico">♀</span><span>عطور نسائية</span></a>
+      <a href="#offers" class="cat-card" data-cat="unisex"><span class="cat-ico">⚭</span><span>مشتركة</span></a>
+      <a href="#offers" class="cat-card" data-cat="oud"><span class="cat-ico">🪵</span><span>العود والبخور</span></a>
+      <a href="#offers" class="cat-card" data-cat="musk"><span class="cat-ico">✿</span><span>المسك</span></a>
+      <a href="#offers" class="cat-card" data-cat="gift"><span class="cat-ico">🎁</span><span>هدايا</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- Brands -->
+<section class="brands" id="brands">
+  <div class="container">
+    <h2 class="section-title">الماركات العالمية</h2>
+    <div class="brands-grid" id="brandsGrid"></div>
+  </div>
+</section>
+
+<!-- Promo -->
+<section class="promo">
+  <div class="container promo-inner">
+    <div>
+      <h3>اشترك في النشرة البريدية</h3>
+      <p>احصل على 10% خصم على أول طلب لك وعروض حصرية</p>
+    </div>
+    <form class="newsletter" onsubmit="event.preventDefault(); alert('تم الاشتراك بنجاح ✓');">
+      <input type="email" placeholder="بريدك الإلكتروني" required />
+      <button class="btn btn-primary">اشترك</button>
+    </form>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="container footer-grid">
+    <div>
+      <img src="logo.png" alt="7 MILLE" class="footer-logo" />
+      <p>7 MILLE - وجهتك السعودية للعطور العالمية الفاخرة. نجمع لك أرقى ماركات العالم بأسعار تنافسية وتوصيل سريع لكل المملكة.</p>
+    </div>
+    <div>
+      <h4>روابط سريعة</h4>
+      <ul><li><a href="#" data-page="about">من نحن</a></li><li><a href="#" data-page="contact">تواصل معنا</a></li><li><a href="#" data-page="faq">الأسئلة الشائعة</a></li><li><a href="#" data-page="blog">المدونة</a></li></ul>
+    </div>
+    <div>
+      <h4>خدمة العملاء</h4>
+      <ul><li><a href="#" data-page="shipping">الشحن والتوصيل</a></li><li><a href="#" data-page="returns">الإرجاع والاستبدال</a></li><li><a href="#" data-page="privacy">سياسة الخصوصية</a></li><li><a href="#" data-page="terms">شروط الاستخدام</a></li></ul>
+
+    </div>
+    <div>
+      <h4>تابعنا</h4>
+      <div class="social">
+        <a href="#" aria-label="instagram" data-icon="ig"></a>
+        <a href="#" aria-label="twitter" data-icon="tw"></a>
+        <a href="#" aria-label="facebook" data-icon="fb"></a>
+        <a href="#" aria-label="whatsapp" data-icon="wa"></a>
+      </div>
+      <a href="admin.html" class="admin-link">لوحة التحكم</a>
+    </div>
+  </div>
+  <div class="copyright">© 2026 7 MILLE - سبعة ملي. جميع الحقوق محفوظة.</div>
+</footer>
+
+<!-- Cart Drawer -->
+<div class="drawer" id="cartDrawer">
+  <div class="drawer-head">
+    <h3>سلة التسوق</h3>
+    <button class="close" data-close aria-label="close" data-icon="close"></button>
+  </div>
+  <div class="drawer-body" id="cartItems"></div>
+  <div class="drawer-foot">
+    <div class="total"><span>الإجمالي:</span><span><span id="cartTotal">0</span> ر.س</span></div>
+    <button class="btn btn-primary w-full" onclick="alert('جاري تحويلك إلى الدفع...')">إتمام الشراء</button>
+  </div>
+</div>
+
+<!-- Wishlist Drawer -->
+<div class="drawer" id="wishDrawer">
+  <div class="drawer-head">
+    <h3>المفضلة</h3>
+    <button class="close" data-close aria-label="close" data-icon="close"></button>
+  </div>
+  <div class="drawer-body" id="wishItems"></div>
+</div>
+
+<!-- Account Modal -->
+<div class="modal" id="accountModal">
+  <div class="modal-box">
+    <button class="close" data-close aria-label="close" data-icon="close"></button>
+    <h3>حسابي</h3>
+    <div class="tabs">
+      <button class="tab active" data-tab="login">تسجيل الدخول</button>
+      <button class="tab" data-tab="register">حساب جديد</button>
+    </div>
+    <form class="tab-panel active" data-panel="login" onsubmit="event.preventDefault(); alert('تم تسجيل الدخول ✓'); closeAll();">
+      <input type="email" placeholder="البريد الإلكتروني" required />
+      <input type="password" placeholder="كلمة المرور" required />
+      <button class="btn btn-primary">دخول</button>
+    </form>
+    <form class="tab-panel" data-panel="register" onsubmit="event.preventDefault(); alert('تم إنشاء الحساب ✓'); closeAll();">
+      <input type="text" placeholder="الاسم الكامل" required />
+      <input type="email" placeholder="البريد الإلكتروني" required />
+      <input type="tel" placeholder="رقم الجوال" required />
+      <input type="password" placeholder="كلمة المرور" required />
+      <button class="btn btn-primary">تسجيل</button>
+    </form>
+  </div>
+</div>
+
+<!-- Page Modal (footer info pages) -->
+<div class="modal" id="pageModal">
+  <div class="modal-box" style="max-width:720px;max-height:85vh;overflow:auto">
+    <button class="close" data-close aria-label="close" data-icon="close"></button>
+    <h3 id="pageTitle"></h3>
+    <div id="pageBody" style="line-height:1.9;color:#333;font-size:15px"></div>
+  </div>
+</div>
+
+<div class="backdrop" id="backdrop"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
+<script src="config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
